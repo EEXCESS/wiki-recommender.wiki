@@ -1,5 +1,4 @@
 
-# Scenario Description
 ## Vorbemerkungen:
  
 Das Verfassen, Redigieren oder Erweitern von Wikipedia-Artikeln erfolgt im Browser unter Verwendung der Wikipedia-eigenen Formatierung /Notation (Wiki-Markup).
